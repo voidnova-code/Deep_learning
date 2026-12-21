@@ -1,2 +1,2 @@
 # Deep_learning
-This repo stor all the work to understand deep learning from scratche(with the prior knowledge of ML)
+This ripo contain all my hard work code to understand Deep learning(With a proper knowledge of machine learning)
